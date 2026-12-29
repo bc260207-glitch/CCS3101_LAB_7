@@ -7,7 +7,7 @@ public class MPV extends Vehicle implements Taxable, printObject {
     private int noOfSeat;
 
     public MPV(String regNo, double value, int noOfSeat) {
-        super(regNo, value);
+        super(regNo, value,0);
         this.noOfSeat = noOfSeat;
     }
 

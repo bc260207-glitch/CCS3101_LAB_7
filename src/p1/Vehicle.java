@@ -7,13 +7,9 @@ public abstract class Vehicle {
     private String regNo;
     private double value;
 
-    public Vehicle(String regNo, double value) {
+    public Vehicle(String regNo, double value, int cc) {
         this.regNo = regNo;
         this.value = value;
-    }
-
-    public Vehicle(String regNo, double value, int cc) {
-        this(regNo, value);
     }
 
     public String getRegNo() {

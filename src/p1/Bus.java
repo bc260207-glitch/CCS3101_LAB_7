@@ -7,7 +7,7 @@ public class Bus extends Vehicle implements Taxable, printObject {
     private int noOfSeat;
 
     public Bus(String regNo, double value, int noOfSeat) {
-        super(regNo, value);
+        super(regNo, value,0);
         this.noOfSeat = noOfSeat;
     }
 

@@ -28,16 +28,9 @@ public abstract class NewspaperSubscriber {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof NewspaperSubscriber)) {
-            return false;
-        }
+        if (this == obj) return true;
+        if (obj == null || !(obj instanceof NewspaperSubscriber)) return false;
         NewspaperSubscriber other = (NewspaperSubscriber) obj;
-        if (this.streetAddress == null || other.streetAddress == null) {
-            return false;
-        }
-        return this.streetAddress.trim().equalsIgnoreCase(other.streetAddress.trim());
+        return streetAddress.equalsIgnoreCase(other.streetAddress);
     }
 }
