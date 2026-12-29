@@ -28,9 +28,11 @@ public abstract class NewspaperSubscriber {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
-        if (obj == null || !(obj instanceof NewspaperSubscriber)) return false;
-        NewspaperSubscriber other = (NewspaperSubscriber) obj;
-        return streetAddress.equalsIgnoreCase(other.streetAddress);
+    	NewspaperSubscriber other = (NewspaperSubscriber) obj;
+        if (this.streetAddress.equals(other.streetAddress)) {
+            return true;
+        }else {
+        	return false;
+        }
     }
 }
